@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import { notFound } from "next/navigation";
+import { permanentRedirect } from "next/navigation";
 import { brusselsOffset, formatDate, offerLd, reader } from "@/lib/content";
 import { SITE_URL, site, villeName, villes, type VilleSlug } from "@/lib/site";
 import { Breadcrumbs, JsonLd } from "@/components/layout-parts";
@@ -35,7 +35,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function EventPage({ params }: Props) {
   const { slug } = await params;
   const e = await reader.collections.evenements.read(slug);
-  if (!e) notFound();
+  // Événement supprimé : on renvoie vers l'agenda plutôt qu'une 404 (liens d'articles, Google).
+  if (!e) permanentRedirect("/agenda");
   const ville = villes[e.ville as VilleSlug];
   const start = e.date ? `${e.date}T${/^\d{1,2}:\d{2}$/.test(e.heure) ? e.heure.padStart(5, "0") : "20:00"}:00${brusselsOffset(e.date)}` : undefined;
 
