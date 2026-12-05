@@ -55,16 +55,16 @@ export default async function PartenairesPage() {
           <Breadcrumbs items={[{ name: "Partenaires" }]} />
           <div className="stats">
             <div className="stat card">
-              <strong>100 %</strong>
-              <span>étudiants, surtout en Bac 2</span>
+              <strong>86 000</strong>
+              <span>vues sur Instagram en un mois (novembre 2026)</span>
             </div>
             <div className="stat card">
-              <strong>3 villes</strong>
-              <span>Bruxelles, Namur, Louvain-la-Neuve</span>
+              <strong>700+</strong>
+              <span>abonnés Instagram, +60 % en un mois</span>
             </div>
             <div className="stat card">
-              <strong>70 000</strong>
-              <span>vues par mois pendant notre campagne d'avril-mai 2026</span>
+              <strong>75 %</strong>
+              <span>de notre audience a entre 18 et 24 ans, à Bruxelles, Namur et LLN</span>
             </div>
           </div>
         </div>
