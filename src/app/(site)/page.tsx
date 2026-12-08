@@ -54,7 +54,7 @@ export default async function Home() {
 
           <div className="story-mock" aria-label="Aperçu de l'agenda de la semaine">
             <div className="story-head">
-              <Wordmark size="2.4rem" />
+              <Wordmark size="2rem" />
               <span className="pill pill-solid">Cette semaine</span>
             </div>
             {next.length > 0 ? (

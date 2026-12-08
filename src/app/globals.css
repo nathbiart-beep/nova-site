@@ -57,10 +57,9 @@ p { margin: 0 0 1em; }
 .skip-link { position: absolute; left: -999px; top: 8px; background: var(--ink); color: var(--white); padding: 8px 14px; border-radius: 8px; z-index: 50; }
 .skip-link:focus { left: 16px; }
 
-/* Wordmark N✦VA */
-.wordmark { display: inline-flex; align-items: center; font-weight: 900; letter-spacing: -0.03em; line-height: 1; }
-.wordmark-star { width: 0.95em; height: 0.95em; color: var(--green); margin: 0 0.02em; }
-.logo-link { text-decoration: none; font-size: 1.9rem; display: inline-flex; }
+/* Wordmark « nova » (nouvelle DA, déc. 2026) */
+.wordmark { display: block; width: auto; flex-shrink: 0; }
+.logo-link { text-decoration: none; font-size: 1.6rem; display: inline-flex; align-items: center; color: var(--ink); }
 
 /* Header */
 .site-header { position: sticky; top: 0; z-index: 20; background: color-mix(in srgb, var(--mint) 92%, transparent); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
@@ -261,7 +260,7 @@ p { margin: 0 0 1em; }
 .site-footer a { color: #ffffff; text-decoration: none; }
 .site-footer a:hover { text-decoration: underline; text-decoration-color: var(--green); }
 .site-footer .muted { color: #a7b8a7; }
-.site-footer .logo-link { color: #ffffff; font-size: 2.4rem; }
+.site-footer .logo-link { color: #ffffff; font-size: 2.1rem; }
 .footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 32px; }
 .footer-title { font-size: 0.85rem; letter-spacing: 0.1em; color: var(--green); margin-bottom: 14px; }
 .footer-links { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; font-size: 0.95rem; overflow-wrap: anywhere; }
