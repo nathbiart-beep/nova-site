@@ -51,6 +51,7 @@ export const villes: Record<
     campus: string[];
     lieux: string;
     faq: { q: string; a: string }[];
+    guide: { h: string; p: string }[];
     geo: { lat: number; lng: number };
   }
 > = {
@@ -83,6 +84,15 @@ export const villes: Record<
         q: "Comment faire apparaître ma soirée dans l'agenda NOVA ?",
         a: "Envoie ton événement en message privé sur Instagram (@novastudent.be) ou par e-mail à contact@novastudent.be avec la date, l'heure, le lieu et l'organisateur.",
       },
+      {
+        q: "Quelles soirées étudiantes ce soir à Bruxelles ?",
+        a: "Les soirées du jour sont en haut de cette page, dans la partie « Ce soir à Bruxelles ». L'agenda est mis à jour chaque semaine avec les TD et soirées des cercles.",
+      },
+    ],
+    guide: [
+      { h: "Quand sortir à Bruxelles quand on est étudiant ?", p: "La vie étudiante bruxelloise vit surtout du lundi au jeudi : c'est là que tombent les TD des cercles, les soirées à thème et les guindailles. Le week-end, beaucoup d'étudiants rentrent chez eux, et la fête se déplace vers les clubs et les grosses soirées organisées en ville." },
+      { h: "Les TD des cercles", p: "Le TD (thé dansant) est la soirée étudiante typique à Bruxelles. Les cercles de l'ULB et de la VUB en organisent presque chaque semaine, souvent sur le campus du Solbosch ou de la Plaine. L'entrée est généralement gratuite ou à petit prix, et les boissons sont à prix étudiant." },
+      { h: "Rentrer après une soirée", p: "Les métros et trams s'arrêtent vers minuit et demi. Pour rentrer après un TD, prévois un Villo, une trottinette partagée ou un taxi partagé. Avec le code NOVA, tu as -50 % sur tes deux premiers trajets Heetch." },
     ],
     geo: { lat: 50.8467, lng: 4.3525 },
   },
@@ -111,6 +121,19 @@ export const villes: Record<
         q: "Comment proposer ma soirée ?",
         a: "Envoie-nous ton événement sur Instagram (@novastudent.be) ou à contact@novastudent.be.",
       },
+      {
+        q: "Quelles soirées à Namur ce soir ?",
+        a: "Les soirées du jour sont en haut de cette page, dans la partie « Ce soir à Namur ». Le reste de la semaine suit, jour par jour.",
+      },
+      {
+        q: "Quelles soirées à Namur ce week-end ?",
+        a: "Le week-end, les soirées étudiantes sont plus rares à Namur. Celles qui ont lieu sont dans la partie « Ce week-end à Namur » de cette page.",
+      },
+    ],
+    guide: [
+      { h: "Quand sortir à Namur quand on est étudiant ?", p: "À Namur, les soirées étudiantes ont surtout lieu du lundi au jeudi, quand les étudiants de l'UNamur, de l'Hénallux et des hautes écoles sont en ville. Le mardi, le mercredi et le jeudi sont les grands soirs. Le week-end, la ville est plus calme côté étudiants : ce sont plutôt les bars et les soirées ouvertes à tous." },
+      { h: "Les soirées des cercles", p: "Les cercles facultaires, les régionales et les comités organisent l'essentiel des soirées étudiantes namuroises : soirées à thème, TD, guindailles et grands rendez-vous comme la Saint-Nicolas des étudiants. Beaucoup se passent dans les bars étudiants du centre-ville, à deux pas de l'université." },
+      { h: "Rentrer après une soirée", p: "La plupart des soirées sont dans le centre, accessible à pied depuis les kots. Pour rentrer plus loin, organise-toi avant la soirée : covoiturage avec des potes ou taxi." },
     ],
     geo: { lat: 50.4669, lng: 4.8675 },
   },
@@ -143,6 +166,15 @@ export const villes: Record<
         q: "Comment proposer ma soirée ?",
         a: "Envoie-nous ton événement sur Instagram (@novastudent.be) ou à contact@novastudent.be.",
       },
+      {
+        q: "Quelles soirées à LLN ce week-end ?",
+        a: "La plupart des soirées étudiantes à Louvain-la-Neuve ont lieu en semaine. Les soirées du week-end, quand il y en a, sont dans la partie « Ce week-end à LLN » de cette page.",
+      },
+    ],
+    guide: [
+      { h: "Quand sortir à LLN quand on est étudiant ?", p: "À Louvain-la-Neuve, la fête se passe du lundi au jeudi. Le jeudi soir, beaucoup d'étudiants rentrent chez eux et la ville se vide le week-end. Les soirées de cercles, de régionales et de kots-à-projet remplissent toute la semaine, avec les grands rendez-vous comme les 24h vélo à l'automne." },
+      { h: "Casas, cercles et régionales", p: "La casa, c'est le bar d'un cercle ou d'une régionale. On y fait les soirées, les guindailles et les afterworks étudiants. Tout est dans la ville piétonne, à quelques minutes à pied des kots, ce qui permet d'enchaîner plusieurs soirées le même soir." },
+      { h: "Rentrer après une soirée", p: "À LLN, presque tout se fait à pied. Pour rentrer à Bruxelles ou à Namur après une soirée, il y a parfois des trains de nuit lors des gros événements (comme les 24h vélo). Sinon, organise ton retour avant la soirée." },
     ],
     geo: { lat: 50.6681, lng: 4.6118 },
   },

@@ -119,7 +119,7 @@ export default async function EventPage({ params }: Props) {
           )}
           {ville && (
             <Link className="btn btn-ghost" href={`/villes/${ville.slug}`}>
-              Autres soirées à {ville.name}
+              Toutes les soirées étudiantes à {ville.name}
             </Link>
           )}
         </div>
