@@ -55,12 +55,12 @@ export default async function PartenairesPage() {
           <Breadcrumbs items={[{ name: "Partenaires" }]} />
           <div className="stats">
             <div className="stat card">
-              <strong>86 000</strong>
-              <span>vues sur Instagram en un mois (novembre 2026)</span>
+              <strong>110 000+</strong>
+              <span>vues sur Instagram en 30 jours, pour 720+ abonnés (au 8 décembre 2026)</span>
             </div>
             <div className="stat card">
-              <strong>700+</strong>
-              <span>abonnés Instagram, +60 % en un mois</span>
+              <strong>1 300+</strong>
+              <span>visiteurs uniques sur novastudent.be en 30 jours, près de la moitié via Google</span>
             </div>
             <div className="stat card">
               <strong>75 %</strong>
