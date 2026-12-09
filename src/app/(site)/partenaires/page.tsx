@@ -56,7 +56,7 @@ export default async function PartenairesPage() {
           <div className="stats">
             <div className="stat card">
               <strong>110 000+</strong>
-              <span>vues sur Instagram en 30 jours, pour 720+ abonnés (au 8 décembre 2026)</span>
+              <span>vues sur Instagram en 30 jours, pour 720+ abonnés (au 9 décembre 2026)</span>
             </div>
             <div className="stat card">
               <strong>1 300+</strong>
